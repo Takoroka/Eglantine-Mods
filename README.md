@@ -1,4 +1,4 @@
-# Eglantine community mods
+# Eglantine community mods (Scrapped idea)
 
 The community mod list for [Eglantine](https://github.com/Djihads80/Eglantine). In Eglantine, open
 **Tools > Mod List** and click **Refresh list**:
